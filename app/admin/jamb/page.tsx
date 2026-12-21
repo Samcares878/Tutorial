@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { supabase } from "../../../lib/supabase";
-import PageShell from "../../../components/PageShell";
+import { supabase } from "@/lib/supabase";
+import PageShell from "@/components/PageShell";
 
 type Attempt = {
   id: number;
